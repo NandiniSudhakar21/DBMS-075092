@@ -1,0 +1,118 @@
+{
+  "total_records": 800,
+  "unique_order_ids": 800,
+  "duplicate_order_ids": 0,
+  "status_counts": {
+    "Delivered": 674,
+    "Cancelled": 126
+  },
+  "delivered_on_time": 429,
+  "delivered_late": 245,
+  "on_time_rate_delivered_pct": 63.65,
+  "order_value_total_inr": 444450,
+  "delivered_order_value_inr": 371950,
+  "cancelled_associated_order_value_inr": 72500,
+  "missing_values_by_column": {
+    "order_id": 0,
+    "order_date": 0,
+    "city": 0,
+    "cuisine": 0,
+    "order_value_inr": 0,
+    "status": 0,
+    "promised_minutes": 0,
+    "delivery_minutes": 126,
+    "payment_method": 0,
+    "customer_rating": 126,
+    "cancellation_reason": 674
+  },
+  "city_delivery": {
+    "Bengaluru": {
+      "delivered_orders": 137,
+      "avg_delivery_minutes": 40.01,
+      "on_time_orders": 72,
+      "on_time_rate_pct": 52.55
+    },
+    "Delhi": {
+      "delivered_orders": 167,
+      "avg_delivery_minutes": 36.74,
+      "on_time_orders": 117,
+      "on_time_rate_pct": 70.06
+    },
+    "Hyderabad": {
+      "delivered_orders": 125,
+      "avg_delivery_minutes": 38.52,
+      "on_time_orders": 81,
+      "on_time_rate_pct": 64.8
+    },
+    "Mumbai": {
+      "delivered_orders": 149,
+      "avg_delivery_minutes": 37.56,
+      "on_time_orders": 85,
+      "on_time_rate_pct": 57.05
+    },
+    "Pune": {
+      "delivered_orders": 96,
+      "avg_delivery_minutes": 33.09,
+      "on_time_orders": 74,
+      "on_time_rate_pct": 77.08
+    }
+  },
+  "city_cancellations": {
+    "Bengaluru": {
+      "total_orders": 154,
+      "cancelled_orders": 17,
+      "cancellation_rate_pct": 11.04
+    },
+    "Delhi": {
+      "total_orders": 187,
+      "cancelled_orders": 20,
+      "cancellation_rate_pct": 10.7
+    },
+    "Hyderabad": {
+      "total_orders": 157,
+      "cancelled_orders": 32,
+      "cancellation_rate_pct": 20.38
+    },
+    "Mumbai": {
+      "total_orders": 188,
+      "cancelled_orders": 39,
+      "cancellation_rate_pct": 20.74
+    },
+    "Pune": {
+      "total_orders": 114,
+      "cancelled_orders": 18,
+      "cancellation_rate_pct": 15.79
+    }
+  },
+  "cancellation_reasons": {
+    "Restaurant delay": {
+      "cancelled_orders": 51,
+      "associated_order_value_inr": 29730
+    },
+    "Rider unavailable": {
+      "cancelled_orders": 36,
+      "associated_order_value_inr": 20590
+    },
+    "Customer cancelled": {
+      "cancelled_orders": 29,
+      "associated_order_value_inr": 16670
+    },
+    "Payment issue": {
+      "cancelled_orders": 10,
+      "associated_order_value_inr": 5510
+    }
+  },
+  "average_rating_by_cuisine": {
+    "South Indian": 3.75,
+    "Fast Food": 3.71,
+    "North Indian": 3.65,
+    "Italian": 3.65,
+    "Chinese": 3.61
+  },
+  "payment_method_counts": {
+    "Card": 222,
+    "UPI": 197,
+    "Wallet": 197,
+    "Cash on Delivery": 184
+  }
+}

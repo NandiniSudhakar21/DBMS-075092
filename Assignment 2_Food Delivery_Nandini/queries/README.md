@@ -1,0 +1,2 @@
+# MongoDB query files
+Run scripts in order: `01_Import_and_Basic_Validation.js`, `02_Data_Quality_Checks.js`, `03_Business_Problem_1_Delivery_Performance.js`, `04_Business_Problem_2_Cancellations.js`, then `05_Supporting_Customer_and_Payment_Insights.js`. The consolidated `Food_Delivery_MongoDB_Queries.js` retains the complete original query sequence. Use mongosh connected to the same deployment and database/collection specified in each script. The CSV must be imported first.
