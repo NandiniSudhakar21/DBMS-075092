@@ -19,5 +19,4 @@
 ## Data integrity and provenance
 The original CSV is preserved. The cleaned copy standardizes date/numeric types without deleting records or replacing structurally not-applicable nulls. The CSV was supplied by the student; no publisher or download URL was embedded in the file, so none has been invented. The query evidence contains one intermediate missing-value result that differs from the CSV-level check; this is transparently disclosed in the cleaning log and report.
 
-## Submission note
-Review the cover-page details and, if available, add the original download URL to `documentation/Dataset_Description.md` before final submission.
+
