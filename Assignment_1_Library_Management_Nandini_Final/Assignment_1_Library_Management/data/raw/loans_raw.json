@@ -1,0 +1,1212 @@
+[
+  {
+    "loan_id": 3001,
+    "member_id": 1014,
+    "book_id": 2013,
+    "loan_date": "2026-04-25",
+    "due_date": "2026-05-09",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3002,
+    "member_id": 1007,
+    "book_id": 2007,
+    "loan_date": "2026-04-01",
+    "due_date": "2026-04-15",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3003,
+    "member_id": 1024,
+    "book_id": 2003,
+    "loan_date": "2026-01-22",
+    "due_date": "2026-02-05",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 725
+  },
+  {
+    "loan_id": 3004,
+    "member_id": 1009,
+    "book_id": 2009,
+    "loan_date": "2026-03-13",
+    "due_date": "2026-03-27",
+    "return_date": "2026-03-30",
+    "status": "Returned",
+    "fine_inr": 15
+  },
+  {
+    "loan_id": 3005,
+    "member_id": 1027,
+    "book_id": 2015,
+    "loan_date": "2026-04-05",
+    "due_date": "2026-04-19",
+    "return_date": "2026-04-19",
+    "status": " returned ",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3006,
+    "member_id": 1028,
+    "book_id": 2005,
+    "loan_date": "2026-05-21",
+    "due_date": "2026-06-04",
+    "return_date": "2026-06-15",
+    "status": "Returned",
+    "fine_inr": 55
+  },
+  {
+    "loan_id": 3007,
+    "member_id": 1017,
+    "book_id": 2017,
+    "loan_date": "2026-06-24",
+    "due_date": "2026-07-08",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3008,
+    "member_id": 1011,
+    "book_id": 2007,
+    "loan_date": "2026-03-24",
+    "due_date": "2026-04-07",
+    "return_date": "2026-04-12",
+    "status": "Returned",
+    "fine_inr": 25
+  },
+  {
+    "loan_id": 3009,
+    "member_id": 1013,
+    "book_id": 2013,
+    "loan_date": "2026-03-04",
+    "due_date": "2026-03-18",
+    "return_date": "2026-03-29",
+    "status": "Returned",
+    "fine_inr": 55
+  },
+  {
+    "loan_id": 3010,
+    "member_id": 1010,
+    "book_id": 2007,
+    "loan_date": "2026-06-18",
+    "due_date": "2026-07-02",
+    "return_date": "2026-07-04",
+    "status": "Returned",
+    "fine_inr": -25
+  },
+  {
+    "loan_id": 3011,
+    "member_id": 1022,
+    "book_id": 2008,
+    "loan_date": "2026-06-05",
+    "due_date": "2026-06-19",
+    "return_date": "2026-06-22",
+    "status": "Returned",
+    "fine_inr": 15
+  },
+  {
+    "loan_id": 3012,
+    "member_id": 1019,
+    "book_id": 2008,
+    "loan_date": "2026-03-10",
+    "due_date": "2026-03-24",
+    "return_date": "2026-03-29",
+    "status": "Returned",
+    "fine_inr": 25
+  },
+  {
+    "loan_id": 3013,
+    "member_id": 1001,
+    "book_id": 2010,
+    "loan_date": "2026-04-17",
+    "due_date": "2026-05-01",
+    "return_date": "2026-05-07",
+    "status": "Returned",
+    "fine_inr": 30
+  },
+  {
+    "loan_id": 3014,
+    "member_id": 1026,
+    "book_id": 2018,
+    "loan_date": "2026-06-25",
+    "due_date": "2026-07-09",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3015,
+    "member_id": 9999,
+    "book_id": 2001,
+    "loan_date": "2026-03-16",
+    "due_date": "2026-03-30",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3016,
+    "member_id": 1008,
+    "book_id": 2019,
+    "loan_date": "2026-03-04",
+    "due_date": "2026-03-18",
+    "return_date": "2026-03-14",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3017,
+    "member_id": 1030,
+    "book_id": 2019,
+    "loan_date": "2026-02-26",
+    "due_date": "2026-03-12",
+    "return_date": "2026-03-18",
+    "status": "Returned",
+    "fine_inr": 30
+  },
+  {
+    "loan_id": 3018,
+    "member_id": 1010,
+    "book_id": 2017,
+    "loan_date": "2026-05-21",
+    "due_date": "2026-06-04",
+    "return_date": "2026-06-06",
+    "status": "Returned",
+    "fine_inr": 10
+  },
+  {
+    "loan_id": 3019,
+    "member_id": 1014,
+    "book_id": 2003,
+    "loan_date": "2026-05-19",
+    "due_date": "2026-06-02",
+    "return_date": "2026-06-09",
+    "status": "Returned",
+    "fine_inr": 35
+  },
+  {
+    "loan_id": 3020,
+    "member_id": 1012,
+    "book_id": 2006,
+    "loan_date": "not-a-date",
+    "due_date": "2026-03-10",
+    "return_date": "2026-03-11",
+    "status": "Returned",
+    "fine_inr": 5
+  },
+  {
+    "loan_id": 3021,
+    "member_id": 1018,
+    "book_id": 2010,
+    "loan_date": "2026-02-23",
+    "due_date": "2026-03-09",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 565
+  },
+  {
+    "loan_id": 3022,
+    "member_id": 1016,
+    "book_id": 2013,
+    "loan_date": "2026-05-10",
+    "due_date": "2026-05-24",
+    "return_date": "2026-06-02",
+    "status": "Returned",
+    "fine_inr": 45
+  },
+  {
+    "loan_id": 3023,
+    "member_id": 1027,
+    "book_id": 2010,
+    "loan_date": "2026-05-04",
+    "due_date": "2026-05-18",
+    "return_date": "2026-05-28",
+    "status": "Returned",
+    "fine_inr": 50
+  },
+  {
+    "loan_id": 3024,
+    "member_id": 1017,
+    "book_id": 2013,
+    "loan_date": "2026-01-11",
+    "due_date": "2026-01-25",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 780
+  },
+  {
+    "loan_id": 3025,
+    "member_id": 1025,
+    "book_id": 2022,
+    "loan_date": "2026-04-29",
+    "due_date": "2026-05-13",
+    "return_date": "2026-05-13",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3026,
+    "member_id": 1021,
+    "book_id": 2008,
+    "loan_date": "2026-04-14",
+    "due_date": "2026-04-28",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 315
+  },
+  {
+    "loan_id": 3027,
+    "member_id": 1028,
+    "book_id": 2022,
+    "loan_date": "2026-03-01",
+    "due_date": "2026-03-15",
+    "return_date": "2026-03-23",
+    "status": "Returned",
+    "fine_inr": 40
+  },
+  {
+    "loan_id": 3028,
+    "member_id": 1011,
+    "book_id": 2004,
+    "loan_date": "2026-03-27",
+    "due_date": "2026-04-10",
+    "return_date": "2026-04-19",
+    "status": "Returned",
+    "fine_inr": 45
+  },
+  {
+    "loan_id": 3029,
+    "member_id": 1006,
+    "book_id": 2002,
+    "loan_date": "2026-06-17",
+    "due_date": "2026-07-01",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3030,
+    "member_id": 1018,
+    "book_id": 2016,
+    "loan_date": "2026-06-12",
+    "due_date": "2026-06-26",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3031,
+    "member_id": 1004,
+    "book_id": 2015,
+    "loan_date": "2026-05-13",
+    "due_date": "2026-05-27",
+    "return_date": "2026-05-23",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3032,
+    "member_id": 1001,
+    "book_id": 2019,
+    "loan_date": "2026-06-10",
+    "due_date": "2026-06-24",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3033,
+    "member_id": 1010,
+    "book_id": 2024,
+    "loan_date": "2026-01-09",
+    "due_date": "2026-01-23",
+    "return_date": "2026-01-18",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3034,
+    "member_id": 1020,
+    "book_id": 2009,
+    "loan_date": "2026-03-12",
+    "due_date": "2026-03-26",
+    "return_date": "2026-03-30",
+    "status": "Returned",
+    "fine_inr": 20
+  },
+  {
+    "loan_id": 3035,
+    "member_id": 1019,
+    "book_id": 2016,
+    "loan_date": "2026-05-27",
+    "due_date": "2026-06-10",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3036,
+    "member_id": 1008,
+    "book_id": 2019,
+    "loan_date": "2026-01-04",
+    "due_date": "2026-01-18",
+    "return_date": "2026-01-17",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3037,
+    "member_id": 1008,
+    "book_id": 2022,
+    "loan_date": "2026-01-13",
+    "due_date": "2026-01-27",
+    "return_date": "2026-02-03",
+    "status": "Returned",
+    "fine_inr": 35
+  },
+  {
+    "loan_id": 3038,
+    "member_id": 1018,
+    "book_id": 2022,
+    "loan_date": "2026-04-03",
+    "due_date": "2026-04-17",
+    "return_date": "2026-04-20",
+    "status": "Returned",
+    "fine_inr": 15
+  },
+  {
+    "loan_id": 3039,
+    "member_id": 1023,
+    "book_id": 2006,
+    "loan_date": "2026-02-16",
+    "due_date": "2026-03-02",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3040,
+    "member_id": 1009,
+    "book_id": 2013,
+    "loan_date": "2026-05-16",
+    "due_date": "2026-05-30",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 155
+  },
+  {
+    "loan_id": 3041,
+    "member_id": 1010,
+    "book_id": 2008,
+    "loan_date": "2026-03-13",
+    "due_date": "2026-03-27",
+    "return_date": "2026-03-26",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3042,
+    "member_id": 1015,
+    "book_id": 2004,
+    "loan_date": "2026-01-16",
+    "due_date": "2026-01-30",
+    "return_date": "2026-02-04",
+    "status": "Returned",
+    "fine_inr": 25
+  },
+  {
+    "loan_id": 3043,
+    "member_id": 1007,
+    "book_id": 2005,
+    "loan_date": "2026-04-13",
+    "due_date": "2026-04-27",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3044,
+    "member_id": 1022,
+    "book_id": 2002,
+    "loan_date": "2026-03-25",
+    "due_date": "2026-04-08",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 415
+  },
+  {
+    "loan_id": 3045,
+    "member_id": 1003,
+    "book_id": 2013,
+    "loan_date": "2026-03-06",
+    "due_date": "2026-03-20",
+    "return_date": "2026-03-18",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3046,
+    "member_id": 1027,
+    "book_id": 2001,
+    "loan_date": "2026-06-04",
+    "due_date": "2026-06-18",
+    "return_date": "2026-06-22",
+    "status": "Returned",
+    "fine_inr": 20
+  },
+  {
+    "loan_id": 3047,
+    "member_id": 1016,
+    "book_id": 2015,
+    "loan_date": "2026-04-11",
+    "due_date": "2026-04-25",
+    "return_date": "2026-05-04",
+    "status": "Returned",
+    "fine_inr": 45
+  },
+  {
+    "loan_id": 3048,
+    "member_id": 1013,
+    "book_id": 2011,
+    "loan_date": "2026-02-15",
+    "due_date": "2026-03-01",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3049,
+    "member_id": 1016,
+    "book_id": 2002,
+    "loan_date": "2026-05-16",
+    "due_date": "2026-05-30",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 155
+  },
+  {
+    "loan_id": 3050,
+    "member_id": 1015,
+    "book_id": 2004,
+    "loan_date": "2026-01-21",
+    "due_date": "2026-02-04",
+    "return_date": "2026-02-09",
+    "status": "Returned",
+    "fine_inr": 25
+  },
+  {
+    "loan_id": 3051,
+    "member_id": 1028,
+    "book_id": 2010,
+    "loan_date": "2026-06-27",
+    "due_date": "2026-07-11",
+    "return_date": "2026-07-16",
+    "status": "Returned",
+    "fine_inr": 25
+  },
+  {
+    "loan_id": 3052,
+    "member_id": 1002,
+    "book_id": 2025,
+    "loan_date": "2026-04-08",
+    "due_date": "2026-04-22",
+    "return_date": "2026-05-02",
+    "status": "Returned",
+    "fine_inr": 50
+  },
+  {
+    "loan_id": 3053,
+    "member_id": 1009,
+    "book_id": 2016,
+    "loan_date": "2026-01-31",
+    "due_date": "2026-02-14",
+    "return_date": "2026-02-17",
+    "status": "Returned",
+    "fine_inr": 15
+  },
+  {
+    "loan_id": 3054,
+    "member_id": 1009,
+    "book_id": 2009,
+    "loan_date": "2026-06-27",
+    "due_date": "2026-07-11",
+    "return_date": "2026-07-21",
+    "status": "Returned",
+    "fine_inr": 50
+  },
+  {
+    "loan_id": 3055,
+    "member_id": 1015,
+    "book_id": 2024,
+    "loan_date": "2026-05-18",
+    "due_date": "2026-06-01",
+    "return_date": "2026-06-13",
+    "status": "Returned",
+    "fine_inr": 60
+  },
+  {
+    "loan_id": 3056,
+    "member_id": 1007,
+    "book_id": 2019,
+    "loan_date": "2026-04-11",
+    "due_date": "2026-04-25",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3057,
+    "member_id": 1001,
+    "book_id": 2004,
+    "loan_date": "2026-02-27",
+    "due_date": "2026-03-13",
+    "return_date": "2026-03-18",
+    "status": "Returned",
+    "fine_inr": 25
+  },
+  {
+    "loan_id": 3058,
+    "member_id": 1025,
+    "book_id": 2002,
+    "loan_date": "2026-06-06",
+    "due_date": "2026-06-20",
+    "return_date": "2026-06-21",
+    "status": "Returned",
+    "fine_inr": 5
+  },
+  {
+    "loan_id": 3059,
+    "member_id": 1027,
+    "book_id": 2015,
+    "loan_date": "2026-04-16",
+    "due_date": "2026-04-30",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3060,
+    "member_id": 1008,
+    "book_id": 2001,
+    "loan_date": "2026-04-08",
+    "due_date": "2026-04-22",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3061,
+    "member_id": 1004,
+    "book_id": 2025,
+    "loan_date": "2026-05-29",
+    "due_date": "2026-06-12",
+    "return_date": "2026-06-23",
+    "status": "Returned",
+    "fine_inr": 55
+  },
+  {
+    "loan_id": 3062,
+    "member_id": 1024,
+    "book_id": 2012,
+    "loan_date": "2026-05-19",
+    "due_date": "2026-06-02",
+    "return_date": "2026-06-10",
+    "status": "Returned",
+    "fine_inr": 40
+  },
+  {
+    "loan_id": 3063,
+    "member_id": 1010,
+    "book_id": 2006,
+    "loan_date": "2026-01-16",
+    "due_date": "2026-01-30",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3064,
+    "member_id": 1018,
+    "book_id": 2003,
+    "loan_date": "2026-05-31",
+    "due_date": "2026-06-14",
+    "return_date": "2026-06-21",
+    "status": "Returned",
+    "fine_inr": 35
+  },
+  {
+    "loan_id": 3065,
+    "member_id": 1019,
+    "book_id": 2014,
+    "loan_date": "2026-03-31",
+    "due_date": "2026-04-14",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3066,
+    "member_id": 1014,
+    "book_id": 2020,
+    "loan_date": "2026-03-10",
+    "due_date": "2026-03-24",
+    "return_date": "2026-04-03",
+    "status": "Returned",
+    "fine_inr": 50
+  },
+  {
+    "loan_id": 3067,
+    "member_id": 1010,
+    "book_id": 2005,
+    "loan_date": "2026-06-23",
+    "due_date": "2026-07-07",
+    "return_date": "2026-07-06",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3068,
+    "member_id": 1011,
+    "book_id": 2001,
+    "loan_date": "2026-01-17",
+    "due_date": "2026-01-31",
+    "return_date": "2026-01-31",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3069,
+    "member_id": 1002,
+    "book_id": 2019,
+    "loan_date": "2026-02-13",
+    "due_date": "2026-02-27",
+    "return_date": "2026-03-07",
+    "status": "Returned",
+    "fine_inr": 40
+  },
+  {
+    "loan_id": 3070,
+    "member_id": 1028,
+    "book_id": 2009,
+    "loan_date": "2026-05-14",
+    "due_date": "2026-05-28",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 165
+  },
+  {
+    "loan_id": 3071,
+    "member_id": 1008,
+    "book_id": 2021,
+    "loan_date": "2026-06-03",
+    "due_date": "2026-06-17",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3072,
+    "member_id": 1024,
+    "book_id": 2017,
+    "loan_date": "2026-01-04",
+    "due_date": "2026-01-18",
+    "return_date": "2026-01-14",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3073,
+    "member_id": 1009,
+    "book_id": 2020,
+    "loan_date": "2026-01-25",
+    "due_date": "2026-02-08",
+    "return_date": "2026-02-08",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3074,
+    "member_id": 1007,
+    "book_id": 2020,
+    "loan_date": "2026-01-13",
+    "due_date": "2026-01-27",
+    "return_date": "2026-02-05",
+    "status": "Returned",
+    "fine_inr": 45
+  },
+  {
+    "loan_id": 3075,
+    "member_id": 1024,
+    "book_id": 2020,
+    "loan_date": "2026-06-05",
+    "due_date": "2026-06-19",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3076,
+    "member_id": 1027,
+    "book_id": 2020,
+    "loan_date": "2026-06-05",
+    "due_date": "2026-06-19",
+    "return_date": "2026-06-18",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3077,
+    "member_id": 1016,
+    "book_id": 2005,
+    "loan_date": "2026-01-08",
+    "due_date": "2026-01-22",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3078,
+    "member_id": 1021,
+    "book_id": 2020,
+    "loan_date": "2026-05-21",
+    "due_date": "2026-06-04",
+    "return_date": "2026-05-30",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3079,
+    "member_id": 1030,
+    "book_id": 2014,
+    "loan_date": "2026-04-13",
+    "due_date": "2026-04-27",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3080,
+    "member_id": 1002,
+    "book_id": 2017,
+    "loan_date": "2026-03-06",
+    "due_date": "2026-03-20",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3081,
+    "member_id": 1023,
+    "book_id": 2019,
+    "loan_date": "2026-04-04",
+    "due_date": "2026-04-18",
+    "return_date": "2026-04-30",
+    "status": "Returned",
+    "fine_inr": 60
+  },
+  {
+    "loan_id": 3082,
+    "member_id": 1013,
+    "book_id": 2013,
+    "loan_date": "2026-04-09",
+    "due_date": "2026-04-23",
+    "return_date": "2026-04-22",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3083,
+    "member_id": 1006,
+    "book_id": 2009,
+    "loan_date": "2026-01-06",
+    "due_date": "2026-01-20",
+    "return_date": "2026-01-20",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3084,
+    "member_id": 1020,
+    "book_id": 2005,
+    "loan_date": "2026-06-12",
+    "due_date": "2026-06-26",
+    "return_date": "2026-06-22",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3085,
+    "member_id": 1024,
+    "book_id": 2021,
+    "loan_date": "2026-02-04",
+    "due_date": "2026-02-18",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3086,
+    "member_id": 1026,
+    "book_id": 2021,
+    "loan_date": "2026-02-28",
+    "due_date": "2026-03-14",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3087,
+    "member_id": 1003,
+    "book_id": 2004,
+    "loan_date": "2026-01-02",
+    "due_date": "2026-01-16",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3088,
+    "member_id": 1002,
+    "book_id": 2010,
+    "loan_date": "2026-06-18",
+    "due_date": "2026-07-02",
+    "return_date": "2026-07-01",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3089,
+    "member_id": 1029,
+    "book_id": 2002,
+    "loan_date": "2026-02-02",
+    "due_date": "2026-02-16",
+    "return_date": "2026-02-19",
+    "status": "Returned",
+    "fine_inr": 15
+  },
+  {
+    "loan_id": 3090,
+    "member_id": 1007,
+    "book_id": 2002,
+    "loan_date": "2026-04-12",
+    "due_date": "2026-04-26",
+    "return_date": "2026-04-25",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3091,
+    "member_id": 1022,
+    "book_id": 2020,
+    "loan_date": "2026-06-03",
+    "due_date": "2026-06-17",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 65
+  },
+  {
+    "loan_id": 3092,
+    "member_id": 1008,
+    "book_id": 2017,
+    "loan_date": "2026-02-10",
+    "due_date": "2026-02-24",
+    "return_date": "2026-03-02",
+    "status": "Returned",
+    "fine_inr": 30
+  },
+  {
+    "loan_id": 3093,
+    "member_id": 1001,
+    "book_id": 2002,
+    "loan_date": "2026-04-23",
+    "due_date": "2026-05-07",
+    "return_date": "2026-05-17",
+    "status": "Returned",
+    "fine_inr": 50
+  },
+  {
+    "loan_id": 3094,
+    "member_id": 1007,
+    "book_id": 2017,
+    "loan_date": "2026-03-26",
+    "due_date": "2026-04-09",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3095,
+    "member_id": 1004,
+    "book_id": 2011,
+    "loan_date": "2026-04-01",
+    "due_date": "2026-04-15",
+    "return_date": "2026-04-10",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3096,
+    "member_id": 1027,
+    "book_id": 2018,
+    "loan_date": "2026-04-06",
+    "due_date": "2026-04-20",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3097,
+    "member_id": 1006,
+    "book_id": 2003,
+    "loan_date": "2026-01-28",
+    "due_date": "2026-02-11",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3098,
+    "member_id": 1026,
+    "book_id": 2007,
+    "loan_date": "2026-01-25",
+    "due_date": "2026-02-08",
+    "return_date": "2026-02-20",
+    "status": "Returned",
+    "fine_inr": 60
+  },
+  {
+    "loan_id": 3099,
+    "member_id": 1002,
+    "book_id": 2024,
+    "loan_date": "2026-03-14",
+    "due_date": "2026-03-28",
+    "return_date": "2026-04-08",
+    "status": "Returned",
+    "fine_inr": 55
+  },
+  {
+    "loan_id": 3100,
+    "member_id": 1024,
+    "book_id": 2011,
+    "loan_date": "2026-04-28",
+    "due_date": "2026-05-12",
+    "return_date": "2026-05-21",
+    "status": "Returned",
+    "fine_inr": 45
+  },
+  {
+    "loan_id": 3101,
+    "member_id": 1007,
+    "book_id": 2001,
+    "loan_date": "2026-06-18",
+    "due_date": "2026-07-02",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3102,
+    "member_id": 1019,
+    "book_id": 2016,
+    "loan_date": "2026-01-06",
+    "due_date": "2026-01-20",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3103,
+    "member_id": 1012,
+    "book_id": 2014,
+    "loan_date": "2026-04-10",
+    "due_date": "2026-04-24",
+    "return_date": "2026-05-05",
+    "status": "Returned",
+    "fine_inr": 55
+  },
+  {
+    "loan_id": 3104,
+    "member_id": 1016,
+    "book_id": 2010,
+    "loan_date": "2026-01-29",
+    "due_date": "2026-02-12",
+    "return_date": "2026-02-16",
+    "status": "Returned",
+    "fine_inr": 20
+  },
+  {
+    "loan_id": 3105,
+    "member_id": 1016,
+    "book_id": 2015,
+    "loan_date": "2026-04-30",
+    "due_date": "2026-05-14",
+    "return_date": "2026-05-12",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3106,
+    "member_id": 1028,
+    "book_id": 2021,
+    "loan_date": "2026-01-10",
+    "due_date": "2026-01-24",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 785
+  },
+  {
+    "loan_id": 3107,
+    "member_id": 1026,
+    "book_id": 2009,
+    "loan_date": "2026-04-02",
+    "due_date": "2026-04-16",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 375
+  },
+  {
+    "loan_id": 3108,
+    "member_id": 1003,
+    "book_id": 2012,
+    "loan_date": "2026-01-13",
+    "due_date": "2026-01-27",
+    "return_date": "2026-01-22",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3109,
+    "member_id": 1015,
+    "book_id": 2010,
+    "loan_date": "2026-01-01",
+    "due_date": "2026-01-15",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3110,
+    "member_id": 1012,
+    "book_id": 2018,
+    "loan_date": "2026-02-18",
+    "due_date": "2026-03-04",
+    "return_date": "2026-03-12",
+    "status": "Returned",
+    "fine_inr": 40
+  },
+  {
+    "loan_id": 3111,
+    "member_id": 1016,
+    "book_id": 2017,
+    "loan_date": "2026-01-05",
+    "due_date": "2026-01-19",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 810
+  },
+  {
+    "loan_id": 3112,
+    "member_id": 1004,
+    "book_id": 2004,
+    "loan_date": "2026-05-08",
+    "due_date": "2026-05-22",
+    "return_date": "2026-05-18",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3113,
+    "member_id": 1005,
+    "book_id": 2014,
+    "loan_date": "2026-03-30",
+    "due_date": "2026-04-13",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3114,
+    "member_id": 1029,
+    "book_id": 2025,
+    "loan_date": "2026-02-17",
+    "due_date": "2026-03-03",
+    "return_date": "2026-03-05",
+    "status": "Returned",
+    "fine_inr": 10
+  },
+  {
+    "loan_id": 3115,
+    "member_id": 1013,
+    "book_id": 2019,
+    "loan_date": "2026-01-05",
+    "due_date": "2026-01-19",
+    "return_date": "2026-01-20",
+    "status": "Returned",
+    "fine_inr": 5
+  },
+  {
+    "loan_id": 3116,
+    "member_id": 1030,
+    "book_id": 2013,
+    "loan_date": "2026-05-24",
+    "due_date": "2026-06-07",
+    "return_date": "2026-06-10",
+    "status": "Returned",
+    "fine_inr": 15
+  },
+  {
+    "loan_id": 3117,
+    "member_id": 1015,
+    "book_id": 2015,
+    "loan_date": "2026-03-01",
+    "due_date": "2026-03-15",
+    "return_date": "2026-03-22",
+    "status": "Returned",
+    "fine_inr": 35
+  },
+  {
+    "loan_id": 3118,
+    "member_id": 1013,
+    "book_id": 2012,
+    "loan_date": "2026-01-06",
+    "due_date": "2026-01-20",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  },
+  {
+    "loan_id": 3119,
+    "member_id": 1029,
+    "book_id": 2021,
+    "loan_date": "2026-04-15",
+    "due_date": "2026-04-29",
+    "return_date": "2026-05-09",
+    "status": "Returned",
+    "fine_inr": 50
+  },
+  {
+    "loan_id": 3120,
+    "member_id": 1029,
+    "book_id": 2010,
+    "loan_date": "2026-04-09",
+    "due_date": "2026-04-23",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 340
+  },
+  {
+    "loan_id": 3001,
+    "member_id": 1014,
+    "book_id": 2013,
+    "loan_date": "2026-04-25",
+    "due_date": "2026-05-09",
+    "return_date": null,
+    "status": "Issued",
+    "fine_inr": 0
+  }
+]

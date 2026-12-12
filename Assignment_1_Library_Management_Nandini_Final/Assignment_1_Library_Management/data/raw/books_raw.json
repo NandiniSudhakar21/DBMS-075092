@@ -1,0 +1,202 @@
+[
+  {
+    "book_id": 2001,
+    "title": "The Silent River",
+    "author": "Asha Mehta",
+    "genre": "Fiction",
+    "publication_year": 2014,
+    "copies_owned": 6
+  },
+  {
+    "book_id": 2002,
+    "title": "Basics of Astronomy",
+    "author": "R. Kapoor",
+    "genre": "Science",
+    "publication_year": 2008,
+    "copies_owned": 6
+  },
+  {
+    "book_id": 2003,
+    "title": "Finance for Everyone",
+    "author": "Neel Shah",
+    "genre": "business",
+    "publication_year": 2018,
+    "copies_owned": 6
+  },
+  {
+    "book_id": 2004,
+    "title": "India Through Time",
+    "author": "M. Rao",
+    "genre": "History",
+    "publication_year": 2020,
+    "copies_owned": 5
+  },
+  {
+    "book_id": 2005,
+    "title": "Python Fundamentals",
+    "author": "K. Iyer",
+    "genre": "Technology",
+    "publication_year": 2013,
+    "copies_owned": 8
+  },
+  {
+    "book_id": 2006,
+    "title": "Modern Short Stories",
+    "author": "S. Das",
+    "genre": "Literature",
+    "publication_year": 2015,
+    "copies_owned": 4
+  },
+  {
+    "book_id": 2007,
+    "title": "The Blue Window",
+    "author": "A. Sen",
+    "genre": "Fiction",
+    "publication_year": 2023,
+    "copies_owned": 2
+  },
+  {
+    "book_id": 2008,
+    "title": "Human Biology",
+    "author": "P. Nair",
+    "genre": "Science",
+    "publication_year": 2007,
+    "copies_owned": 8
+  },
+  {
+    "book_id": 2009,
+    "title": "Understanding Markets",
+    "author": "V. Khanna",
+    "genre": "Business",
+    "publication_year": 2022,
+    "copies_owned": 8
+  },
+  {
+    "book_id": 2010,
+    "title": "World Civilisations",
+    "author": "T. Bose",
+    "genre": "History",
+    "publication_year": 2010,
+    "copies_owned": 2
+  },
+  {
+    "book_id": 2011,
+    "title": "Data and Decisions",
+    "author": "R. Menon",
+    "genre": "Technology",
+    "publication_year": 2015,
+    "copies_owned": 5
+  },
+  {
+    "book_id": 2012,
+    "title": "Poems at Dawn",
+    "author": "L. Roy",
+    "genre": "Literature",
+    "publication_year": 2009,
+    "copies_owned": 3
+  },
+  {
+    "book_id": 2013,
+    "title": "A City of Stars",
+    "author": "N. Jain",
+    "genre": "Fiction",
+    "publication_year": 2024,
+    "copies_owned": 6
+  },
+  {
+    "book_id": 2014,
+    "title": "Climate and Earth",
+    "author": "D. Verma",
+    "genre": "Science",
+    "publication_year": 2012,
+    "copies_owned": 2
+  },
+  {
+    "book_id": 2015,
+    "title": "Corporate Finance",
+    "author": "A. Bhat",
+    "genre": "Business",
+    "publication_year": 2008,
+    "copies_owned": 2
+  },
+  {
+    "book_id": 2016,
+    "title": "Freedom Narratives",
+    "author": "S. Ali",
+    "genre": "History",
+    "publication_year": 2008,
+    "copies_owned": 4
+  },
+  {
+    "book_id": 2017,
+    "title": "Networks Explained",
+    "author": "J. Thomas",
+    "genre": "Technology",
+    "publication_year": 2008,
+    "copies_owned": 3
+  },
+  {
+    "book_id": 2018,
+    "title": "The Last Monsoon",
+    "author": "P. Ghosh",
+    "genre": "Literature",
+    "publication_year": 2018,
+    "copies_owned": 5
+  },
+  {
+    "book_id": 2019,
+    "title": "Hidden Footprints",
+    "author": "M. Suri",
+    "genre": "Fiction",
+    "publication_year": 2024,
+    "copies_owned": 8
+  },
+  {
+    "book_id": 2020,
+    "title": "Chemistry Around Us",
+    "author": "K. Dutta",
+    "genre": "Science",
+    "publication_year": 2013,
+    "copies_owned": 7
+  },
+  {
+    "book_id": 2021,
+    "title": "Entrepreneurship Today",
+    "author": "R. Sethi",
+    "genre": "Business",
+    "publication_year": 2021,
+    "copies_owned": 6
+  },
+  {
+    "book_id": 2022,
+    "title": "Ancient Trade Routes",
+    "author": "N. Pillai",
+    "genre": "History",
+    "publication_year": 2022,
+    "copies_owned": 2
+  },
+  {
+    "book_id": 2023,
+    "title": "Machine Learning Intro",
+    "author": "A. Kulkarni",
+    "genre": "Technology",
+    "publication_year": 2016,
+    "copies_owned": 3
+  },
+  {
+    "book_id": 2024,
+    "title": "Letters from Home",
+    "author": "I. Paul",
+    "genre": "Literature",
+    "publication_year": 2016,
+    "copies_owned": 3
+  },
+  {
+    "book_id": 2025,
+    "title": "The Paper Garden",
+    "author": "T. Kapoor",
+    "genre": "Fiction",
+    "publication_year": 2013,
+    "copies_owned": 7
+  }
+]

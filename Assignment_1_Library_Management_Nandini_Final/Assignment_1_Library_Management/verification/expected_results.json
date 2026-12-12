@@ -1,0 +1,89 @@
+{
+  "raw_counts": {
+    "members": 30,
+    "books": 25,
+    "loans": 121
+  },
+  "clean_counts": {
+    "members": 30,
+    "books": 25,
+    "loans": 118
+  },
+  "cleaning_actions": {
+    "duplicate_loan_removed": 1,
+    "invalid_member_reference_removed": 1,
+    "invalid_loan_date_removed": 1,
+    "status_normalised": 1,
+    "negative_fine_corrected": 1,
+    "genre_case_normalised": 1,
+    "membership_type_case_normalised": 1
+  },
+  "status_counts": {
+    "Issued": 29,
+    "Overdue": 16,
+    "Returned": 73
+  },
+  "loans_by_genre": {
+    "Fiction": {
+      "loans": 27,
+      "fine_inr": 1405
+    },
+    "Business": {
+      "loans": 21,
+      "fine_inr": 2335
+    },
+    "Technology": {
+      "loans": 15,
+      "fine_inr": 950
+    },
+    "Science": {
+      "loans": 22,
+      "fine_inr": 1210
+    },
+    "History": {
+      "loans": 22,
+      "fine_inr": 1255
+    },
+    "Literature": {
+      "loans": 11,
+      "fine_inr": 195
+    }
+  },
+  "loans_by_city": {
+    "Jaipur": {
+      "loans": 26,
+      "fine_inr": 1625
+    },
+    "Mumbai": {
+      "loans": 25,
+      "fine_inr": 1630
+    },
+    "Pune": {
+      "loans": 25,
+      "fine_inr": 1870
+    },
+    "Delhi": {
+      "loans": 23,
+      "fine_inr": 2000
+    },
+    "Gurugram": {
+      "loans": 19,
+      "fine_inr": 225
+    }
+  },
+  "loans_by_membership_type": {
+    "Faculty": 32,
+    "Student": 47,
+    "Public": 39
+  },
+  "monthly_loan_counts": {
+    "2026-01": 26,
+    "2026-02": 12,
+    "2026-03": 18,
+    "2026-04": 26,
+    "2026-05": 17,
+    "2026-06": 19
+  },
+  "total_recorded_fines_inr": 7350,
+  "interpretation_note": "Synthetic teaching dataset; results describe only the generated sample."
+}
